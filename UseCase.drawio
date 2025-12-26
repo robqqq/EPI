@@ -1,0 +1,97 @@
+<mxfile>
+  <diagram id="908cdd1c-97bf-4fa1-9d34-d18557ffe725" name="UseCase_paimon_moe">
+    <mxGraphModel dx="2037" dy="1627" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="BND" value="" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;dashed=1;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="340" y="90" width="1100" height="760" as="geometry" />
+        </mxCell>
+        <mxCell id="b528a131-9487-415e-9bd7-e894b2f5d182" value="Просмотр карточки сущности" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" parent="BND" vertex="1">
+          <mxGeometry x="490" y="30" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ba74ff06-f7a0-4cc0-8e88-28f07e0fff28" value="Поиск, фильтрация и сортировка" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" parent="BND" vertex="1">
+          <mxGeometry x="780" y="90" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="5dea181c-6deb-4577-b19b-c97a259af919" value="Расчёт прокачки персонажа" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" parent="BND" vertex="1">
+          <mxGeometry x="140" y="200" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="9edb7db8-6c01-4df1-9c3f-b3a7c5c69eda" value="Расчёт прокачки оружия" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" parent="BND" vertex="1">
+          <mxGeometry x="480" y="220" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="b8572700-05dc-4206-adfc-40b6e2f20e8c" value="Формирование плана прокачки" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" parent="BND" vertex="1">
+          <mxGeometry x="800" y="200" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="388e74ac-3326-4b46-84c1-bf3fea2698cb" value="Агрегирование требуемых ресурсов" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" parent="BND" vertex="1">
+          <mxGeometry x="150" y="320" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="4333a976-7c27-4775-bfd1-6be98aca26b9" value="Просмотр источников получения материалов и расписаний" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" parent="BND" vertex="1">
+          <mxGeometry x="480" y="410" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ce7ff8db-6fed-41e6-a3e6-09f2f6416717" value="Сохранение/восстановление состояния (local storage)" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" parent="BND" vertex="1">
+          <mxGeometry x="790" y="360" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1cb8328c-fc4f-4a13-a0e1-3a1a294091f6" value="Выбор языка интерфейса" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" parent="BND" vertex="1">
+          <mxGeometry x="150" y="450" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ed78fdba-c1f6-4b76-96b1-8593a810e67f" value="Обновление игровых данных (новые версии)" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" parent="BND" vertex="1">
+          <mxGeometry x="150" y="590" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="72fd653b-63ad-45aa-af2e-fcbf4a41a3a5" value="Проверка и публикация релиза" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" parent="BND" vertex="1">
+          <mxGeometry x="740" y="590" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="0e90184c-08ae-4ffc-bb71-c9194abe5fdb" value="Пользователь" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="60" y="140" width="60" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="951ba9ed-33b3-4b94-8502-37ff03e40b45" value="Администратор данных" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="80" y="560" width="60" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="16d10091-6c3c-43b2-98ee-c9590c3289dd" style="endArrow=none;html=1;rounded=0;" parent="1" source="0e90184c-08ae-4ffc-bb71-c9194abe5fdb" target="2ccfbe95-d76e-4d91-9114-c2dd47ae16f8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fd408fff-7586-499a-931b-9767f66a7059" style="endArrow=none;html=1;rounded=0;" parent="1" source="2ccfbe95-d76e-4d91-9114-c2dd47ae16f8" target="b528a131-9487-415e-9bd7-e894b2f5d182" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1547089f-72b6-4dd7-96d7-096809e14a38" style="endArrow=none;html=1;rounded=0;" parent="1" source="0e90184c-08ae-4ffc-bb71-c9194abe5fdb" target="ba74ff06-f7a0-4cc0-8e88-28f07e0fff28" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0d8fd4f-07ed-4e03-b7c6-ded1892c7cbd" style="endArrow=none;html=1;rounded=0;" parent="1" source="0e90184c-08ae-4ffc-bb71-c9194abe5fdb" target="5dea181c-6deb-4577-b19b-c97a259af919" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7b0c6914-80f9-4873-9e51-0f522ea4796f" style="endArrow=none;html=1;rounded=0;" parent="1" source="0e90184c-08ae-4ffc-bb71-c9194abe5fdb" target="9edb7db8-6c01-4df1-9c3f-b3a7c5c69eda" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="332ff7cf-4971-4a1c-952b-edf480a0e876" style="endArrow=none;html=1;rounded=0;" parent="1" source="0e90184c-08ae-4ffc-bb71-c9194abe5fdb" target="b8572700-05dc-4206-adfc-40b6e2f20e8c" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3caa6cdd-f74d-497e-801f-d41260474ca6" style="endArrow=none;html=1;rounded=0;" parent="1" source="0e90184c-08ae-4ffc-bb71-c9194abe5fdb" target="388e74ac-3326-4b46-84c1-bf3fea2698cb" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed11fc15-a981-471d-9def-8e32b3770ef2" style="endArrow=none;html=1;rounded=0;" parent="1" source="0e90184c-08ae-4ffc-bb71-c9194abe5fdb" target="4333a976-7c27-4775-bfd1-6be98aca26b9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3fe78a1d-c148-4d36-9a60-e4ac2cd96bdd" style="endArrow=none;html=1;rounded=0;" parent="1" source="0e90184c-08ae-4ffc-bb71-c9194abe5fdb" target="ce7ff8db-6fed-41e6-a3e6-09f2f6416717" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a90e5378-da9c-45ef-be52-87f6f27d165f" style="endArrow=none;html=1;rounded=0;" parent="1" source="0e90184c-08ae-4ffc-bb71-c9194abe5fdb" target="1cb8328c-fc4f-4a13-a0e1-3a1a294091f6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7a257e60-05a1-43fe-a56c-b25316d083d2" style="endArrow=none;html=1;rounded=0;" parent="1" source="951ba9ed-33b3-4b94-8502-37ff03e40b45" target="ed78fdba-c1f6-4b76-96b1-8593a810e67f" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="947f28f0-53b6-4719-9e7f-eba81c0f3876" style="endArrow=none;html=1;rounded=0;" parent="1" source="951ba9ed-33b3-4b94-8502-37ff03e40b45" target="72fd653b-63ad-45aa-af2e-fcbf4a41a3a5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="0e90184c-08ae-4ffc-bb71-c9194abe5fdb" target="2ccfbe95-d76e-4d91-9114-c2dd47ae16f8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="198" as="sourcePoint" />
+            <mxPoint x="784" y="149" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2ccfbe95-d76e-4d91-9114-c2dd47ae16f8" value="Просмотр справочника (персонажи/оружие/артефакты/материалы)" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="470" y="130" width="260" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
